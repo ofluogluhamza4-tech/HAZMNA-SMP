@@ -1,0 +1,242 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HAZMNA SMP | Resmi Sunucu Sitesi</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ background:#090611;
+ color:#f5efff;
+ font-family:Arial,sans-serif;
+ overflow-x:hidden;
+}
+:root{--purple:#a855f7;--light:#d8a5ff;--dark:#160b25}
+header{
+ position:sticky;top:0;z-index:10;
+ background:rgba(9,6,17,.94);
+ border-bottom:1px solid #46236b;
+ padding:18px 7%;
+ display:flex;justify-content:space-between;
+ align-items:center;flex-wrap:wrap;gap:15px;
+ backdrop-filter:blur(12px);
+}
+.logo{font-size:25px;font-weight:900;color:#c084fc}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:#ddd;text-decoration:none;font-size:14px}
+nav a:hover{color:#c084fc}
+.hero{
+ min-height:530px;padding:110px 20px 90px;
+ text-align:center;display:flex;flex-direction:column;
+ justify-content:center;align-items:center;
+ background:
+ radial-gradient(ellipse at 50% 40%,#542080 0%,#21102f 38%,#090611 75%);
+}
+.hero h1{
+ font-size:clamp(45px,9vw,85px);
+ color:#e4c1ff;
+ text-shadow:0 0 25px #a855f7,0 0 65px #7e22ce;
+ letter-spacing:5px;
+}
+.hero p{margin-top:20px;color:#d3c2e6;font-size:17px}
+.tag{
+ margin-top:28px;padding:12px 25px;
+ border:1px solid #a855f7;border-radius:30px;
+ color:#e9d5ff;background:#32104b;
+}
+section{padding:65px 8%;scroll-margin-top:80px}
+.heading{text-align:center;margin-bottom:35px}
+.heading h2{font-size:30px;color:#d8a5ff}
+.heading p{color:#aaa;margin-top:10px}
+.grid{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:20px;
+}
+.card{
+ background:linear-gradient(145deg,#21122f,#100b19);
+ border:1px solid #492665;border-radius:15px;
+ padding:25px;transition:.25s;
+}
+.card:hover{transform:translateY(-5px);border-color:#c084fc}
+.card h3{color:#d8a5ff;margin-bottom:13px}
+.card p,.card li{color:#c7b9d4;line-height:1.8}
+.card ul{padding-left:20px}
+.info{text-align:center}
+.info .big{font-size:27px;color:#d8a5ff;font-weight:bold;margin:12px}
+.pill{
+ display:inline-block;padding:6px 12px;border-radius:20px;
+ background:#32104b;color:#e9d5ff;font-size:13px;
+}
+.rules .card{margin-bottom:5px}
+footer{
+ text-align:center;padding:35px 15px;
+ background:#10091a;border-top:1px solid #492665;
+ color:#a99bb8;
+}
+footer strong{color:#c084fc}
+.small{font-size:13px;color:#9988a8;margin-top:10px}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">🌌 HAZMNA SMP</div>
+ <nav>
+  <a href="#anasayfa">Ana Sayfa</a>
+  <a href="#bilgi">Sunucu</a>
+  <a href="#kurallar">Kurallar</a>
+  <a href="#yetkililer">Yetkililer</a>
+  <a href="#rehber">Katılım Rehberi</a>
+  <a href="#galeri">Galeri</a>
+ </nav>
+</header>
+
+<div class="hero" id="anasayfa">
+ <h1>HAZMNA SMP</h1>
+ <p>Yeni maceralar, yeni savaşlar, yeni hikâyeler!</p>
+ <div class="tag">⚔️ MINECRAFT SURVIVAL • JAVA</div>
+</div>
+
+<section id="bilgi">
+ <div class="heading">
+  <h2>🌌 SUNUCU BİLGİLERİ</h2>
+  <p>HAZMNA SMP hakkında merak edilenler</p>
+ </div>
+ <div class="grid">
+  <div class="card info">
+   <h3>🎮 Sürüm</h3>
+   <div class="big">1.21.11</div>
+   <span class="pill">Java Edition</span>
+  </div>
+  <div class="card info">
+   <h3>🌍 Oyun Modu</h3>
+   <div class="big">SMP</div>
+   <span class="pill">Survival</span>
+  </div>
+  <div class="card info">
+   <h3>🟢 Sunucu Durumu</h3>
+   <div class="big">Yakında</div>
+   <span class="pill">Durum güncellenecek</span>
+  </div>
+ </div>
+</section>
+
+<section id="kurallar" class="rules">
+ <div class="heading">
+  <h2>📜 SUNUCU KURALLARI</h2>
+  <p>HAZMNA SMP'de uyulması gereken kurallar ve cezalar</p>
+ </div>
+ <div class="grid">
+  <div class="card">
+   <h3>🚫 Hile Kullanımı</h3>
+   <p>Hile kullanmak kesinlikle yasaktır.</p>
+   <p><b>Ceza: Kalıcı ban</b></p>
+  </div>
+  <div class="card">
+   <h3>🏠 Survival Özgürlüğü</h3>
+   <p>Normal dünyada yapı kırmak, PvP yapmak ve ev yağmalamak serbesttir.</p>
+  </div>
+  <div class="card">
+   <h3>🏛️ Korunan Alanlar</h3>
+   <p>Spawn ve AFK alanına zarar vermek yasaktır.</p>
+   <p><b>Ceza: 3 gün ban, tekrarı 7 gün ban</b></p>
+  </div>
+  <div class="card">
+   <h3>⚔️ Arena</h3>
+   <p>Arenada blok kırmak veya blok koymak tamamen yasaktır.</p>
+   <p><b>Ceza: 10 gün ban</b></p>
+  </div>
+  <div class="card">
+   <h3>👑 Yetkiyi Kötüye Kullanma</h3>
+   <p>Yetkisini kullanarak oyuncu soyan yetkilinin yetkisi alınır. Çalınan eşyalar sahibine geri verilir.</p>
+  </div>
+  <div class="card">
+   <h3>📢 Büyük Harf Kullanımı</h3>
+   <p>Sürekli büyük harfle yazmak yasaktır.</p>
+   <p><b>Ceza: İlk ihlal 1 saat, tekrarı 2 saat susturma</b></p>
+  </div>
+  <div class="card">
+   <h3>💬 Küfür ve Hakaret</h3>
+   <ul>
+    <li>Hafif küfür: 1 saat susturma</li>
+    <li>Ağır küfür: 3 saat susturma</li>
+    <li>Hakaret: 2 saat susturma</li>
+    <li>Aileye küfür: 1 gün susturma</li>
+    <li>Tekrarında ceza iki katına çıkar.</li>
+   </ul>
+  </div>
+  <div class="card">
+   <h3>📣 Reklam</h3>
+   <p>Reklam yapmak için önceden yetkililerden izin alınmalıdır.</p>
+   <p><b>İzinsiz reklam: 1 gün susturma, tekrarı 3 gün susturma</b></p>
+  </div>
+  <div class="card">
+   <h3>🔁 Spam</h3>
+   <p>Aynı mesajı sürekli göndermek veya sohbeti gereksiz doldurmak yasaktır.</p>
+   <p><b>Ceza: İlk ihlal 30 dakika, tekrarı 1 saat susturma</b></p>
+  </div>
+ </div>
+</section>
+
+<section id="yetkililer">
+ <div class="heading">
+  <h2>👑 YETKİLİ KADROSU</h2>
+  <p>HAZMNA SMP yönetim ekibi</p>
+ </div>
+ <div class="grid">
+  <div class="card info">
+   <h3>👑 Kurucu</h3>
+   <div class="big">HAZMNA</div>
+   <span class="pill">Kurucu</span>
+  </div>
+  <div class="card info">
+   <h3>🛡️ Yetkililer</h3>
+   <div class="big">Yakında</div>
+   <span class="pill">Kadromuz hazırlanıyor</span>
+  </div>
+ </div>
+</section>
+
+<section id="rehber">
+ <div class="heading">
+  <h2>🎮 KATILIM REHBERİ</h2>
+  <p>Sunucuya nasıl katılabilirsin?</p>
+ </div>
+ <div class="grid">
+  <div class="card">
+   <h3>1. Minecraft'ı Aç</h3>
+   <p>Java Edition sürüm 1.21.11'i başlat.</p>
+  </div>
+  <div class="card">
+   <h3>2. Çok Oyunculu</h3>
+   <p>Çok Oyunculu menüsüne gir ve sunucu ekle seçeneğine bas.</p>
+  </div>
+  <div class="card">
+   <h3>3. Sunucu Bilgileri</h3>
+   <p>Sunucu adresi açıklandığında IP adresini girerek katılabilirsin.</p>
+  </div>
+ </div>
+</section>
+
+<section id="galeri">
+ <div class="heading">
+  <h2>📸 GALERİ</h2>
+  <p>HAZMNA SMP'den görüntüler</p>
+ </div>
+ <div class="card info">
+  <h3>🌌 Görseller Çok Yakında!</h3>
+  <p>Sunucumuzdan fotoğraflar burada paylaşılacak.</p>
+ </div>
+</section>
+
+<footer>
+ <strong>🌌 HAZMNA SMP</strong>
+ <p>HAZMNA SMP Resmi Sunucu Sitesi</p>
+ <p class="small">© 2026 HAZMNA SMP • Tüm hakları saklıdır.</p>
+</footer>
+
+</body>
+</html>
