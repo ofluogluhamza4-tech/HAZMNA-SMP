@@ -78,6 +78,66 @@ footer{
 }
 footer strong{color:#c084fc}
 .small{font-size:13px;color:#9988a8;margin-top:10px}
+/* HAZMNA SMP 2027 KIŞ TEMASI */
+.year {
+  font-size: 30px;
+  font-weight: bold;
+  color: #ffffff;
+  text-shadow: 0 0 15px #a855f7;
+  margin-bottom: 8px;
+  position: relative;
+}
+
+.year::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 9px;
+  background: #ffffff;
+  border-radius: 50%;
+  margin-top: -5px;
+}
+
+.hero h1 {
+  position: relative;
+  display: inline-block;
+}
+
+.hero h1::before {
+  content: "";
+  position: absolute;
+  top: -7px;
+  left: 0;
+  width: 100%;
+  height: 10px;
+  background: #ffffff;
+  border-radius: 50%;
+  opacity: 0.9;
+}
+
+body {
+  background-image:
+    radial-gradient(ellipse at top, #30204d 0%, transparent 65%);
+}
+
+body::before {
+  content: "❄  ·  ❅  ·  ❄  ·  ❅  ·  ❄  ·  ❅";
+  position: fixed;
+  top: -30px;
+  left: 0;
+  width: 100%;
+  color: white;
+  font-size: 25px;
+  letter-spacing: 18px;
+  pointer-events: none;
+  z-index: 9999;
+  animation: karYagisi 8s linear infinite;
+}
+
+@keyframes karYagisi {
+  from { transform: translateY(-20px); }
+  to { transform: translateY(100vh); }
+}
 </style>
 </head>
 <body>
@@ -95,6 +155,7 @@ footer strong{color:#c084fc}
 </header>
 
 <div class="hero" id="anasayfa">
+<div class="year">2027</div> 
  <h1>HAZMNA SMP</h1>
  <p>Yeni maceralar, yeni savaşlar, yeni hikâyeler!</p>
  <div class="tag">⚔️ MINECRAFT SURVIVAL • JAVA</div>
