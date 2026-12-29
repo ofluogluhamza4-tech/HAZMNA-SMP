@@ -79,64 +79,84 @@ footer{
 footer strong{color:#c084fc}
 .small{font-size:13px;color:#9988a8;margin-top:10px}
 /* HAZMNA SMP 2027 KIŞ TEMASI */
+
 .year {
   font-size: 30px;
   font-weight: bold;
-  color: #ffffff;
-  text-shadow: 0 0 15px #a855f7;
-  margin-bottom: 8px;
+  color: white;
+  display: inline-block;
   position: relative;
+  z-index: 2;
+}
+.year .last {
+  display: inline-block;
+  transform: rotate(7deg) translateY(9px);
+  position: relative;
+  z-index: 1;
 }
 
-.year::after {
+.year .last::after {
   content: "";
-  display: block;
-  width: 100%;
-  height: 9px;
-  background: #ffffff;
-  border-radius: 50%;
-  margin-top: -5px;
+  position: absolute;
+  bottom: -3px;
+  left: -2px;
+  width: 110%;
+  height: 50%;
+  background: white;
+  border-radius: 50% 50% 0 0;
+  z-index: 2;
 }
-
 .hero h1 {
   position: relative;
   display: inline-block;
+  text-shadow: 0 0 15px #a855f7;
 }
 
-.hero h1::before {
-  content: "";
-  position: absolute;
-  top: -7px;
-  left: 0;
-  width: 100%;
-  height: 10px;
-  background: #ffffff;
-  border-radius: 50%;
-  opacity: 0.9;
+/* 2027'nin 27 kısmını hafif eğme */
+.year .last {
+  display: inline-block;
+  transform: rotate(8deg) translateY(10px);
 }
 
-body {
-  background-image:
-    radial-gradient(ellipse at top, #30204d 0%, transparent 65%);
-}
-
-body::before {
-  content: "❄  ·  ❅  ·  ❄  ·  ❅  ·  ❄  ·  ❅";
+/* Ekranın tamamında kar */
+.snow {
   position: fixed;
-  top: -30px;
-  left: 0;
-  width: 100%;
-  color: white;
-  font-size: 25px;
-  letter-spacing: 18px;
+  inset: -20px 0 0;
   pointer-events: none;
-  z-index: 9999;
-  animation: karYagisi 8s linear infinite;
+  z-index: 99999;
+  overflow: hidden;
 }
 
-@keyframes karYagisi {
-  from { transform: translateY(-20px); }
-  to { transform: translateY(100vh); }
+.snow span {
+  position: absolute;
+  top: -30px;
+  left: var(--x);
+  color: white;
+  font-size: var(--size);
+  opacity: var(--opacity);
+  animation: snowfall var(--speed) linear infinite;
+  animation-delay: var(--delay);
+}
+
+@keyframes snowfall {
+  to {
+    transform: translate3d(var(--drift), 110vh, 0) rotate(360deg);
+  }
+}
+
+/* Sayfanın altında kar örtüsü */
+body::after {
+  content: "";
+  position: fixed;
+  bottom: -5px;
+  left: -5%;
+  width: 110%;
+  height: 75px;
+  background: #fff;
+  border-radius: 50% 50% 0 0 / 35% 35% 0 0;
+  box-shadow: 0 -8px 25px rgba(255,255,255,.35);
+  z-index: 9998;
+  pointer-events: none;
 }
 </style>
 </head>
@@ -155,7 +175,7 @@ body::before {
 </header>
 
 <div class="hero" id="anasayfa">
-<div class="year">2027</div> 
+<div class="year"><span>20</span><span class="last">27</span></div> 
  <h1>HAZMNA SMP</h1>
  <p>Yeni maceralar, yeni savaşlar, yeni hikâyeler!</p>
  <div class="tag">⚔️ MINECRAFT SURVIVAL • JAVA</div>
@@ -304,6 +324,17 @@ body::before {
  <p>HAZMNA SMP Resmi Sunucu Sitesi</p>
  <p class="small">© 2026 HAZMNA SMP • Tüm hakları saklıdır.</p>
 </footer>
-
+<div class="snow" aria-hidden="true">
+  <span style="--x:3%;--size:18px;--speed:9s;--delay:0s;--opacity:.9;--drift:30px">❄</span>
+  <span style="--x:12%;--size:12px;--speed:12s;--delay:2s;--opacity:.7;--drift:-20px">❅</span>
+  <span style="--x:22%;--size:22px;--speed:10s;--delay:1s;--opacity:.9;--drift:25px">❄</span>
+  <span style="--x:33%;--size:14px;--speed:13s;--delay:4s;--opacity:.8;--drift:-30px">❅</span>
+  <span style="--x:44%;--size:19px;--speed:8s;--delay:3s;--opacity:.9;--drift:20px">❄</span>
+  <span style="--x:55%;--size:13px;--speed:11s;--delay:1s;--opacity:.7;--drift:-25px">❅</span>
+  <span style="--x:66%;--size:24px;--speed:12s;--delay:5s;--opacity:.9;--drift:30px">❄</span>
+  <span style="--x:77%;--size:15px;--speed:9s;--delay:2s;--opacity:.8;--drift:-20px">❅</span>
+  <span style="--x:88%;--size:20px;--speed:10s;--delay:4s;--opacity:.9;--drift:25px">❄</span>
+  <span style="--x:97%;--size:13px;--speed:14s;--delay:0s;--opacity:.7;--drift:-30px">❅</span>
+</div>
 </body>
 </html>
